@@ -10,7 +10,7 @@
   },
   "private": true,
   "devDependencies": {
-    "@rollup/rollup-win32-x64-msvc": "^4.63.1",
+    "@rollup/rollup-win32-x64-msvc": "^5.0.0",
     "@tailwindcss/oxide-win32-x64-msvc": "^4.3.3",
     "lightningcss-win32-x64-msvc": "^1.33.0",
     "prettier": "^3.8.1",
